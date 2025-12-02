@@ -1,4 +1,3 @@
-# Installation & Setup
 ARES OS is designed to be cross-platform, running natively on **Windows**, **macOS**, and **Linux**.
 
 ## Method 1: The ARES Launcher (Recommended)
