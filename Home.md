@@ -5,7 +5,7 @@
 Traditional lab automation is often rigid, scripted specifically for one machine or one experiment. ARES is designed to be:
 * **Modular:** Swap out a planner or a device without rewriting your entire experiment.
 * **Cross-Platform:** Runs natively on Windows, Linux, and macOS.
-* **Python Support:** Core components run in high-performance **C#**, but you can integrate hardware and logic using **Python** (via PyAres).
+* **Python Friendly:** Core components run in high-performance **C#**, but you can integrate hardware and logic using **Python** (via PyAres).
 
 ## Core Concepts
 ARES organizes your research into three main component types:
