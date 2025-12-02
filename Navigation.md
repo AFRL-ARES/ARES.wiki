@@ -1,4 +1,4 @@
-ARES uses a unified dashboard interface that provides a consistent experience across Windows, Linux and macOS.
+ARES uses a unified interface that provides a consistent experience across Windows, Linux and macOS.
 
 ## Primary Navigation (Sidebar)
 The collapsible sidebar on the left acts as your main navigation hub.
