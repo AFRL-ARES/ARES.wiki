@@ -45,5 +45,13 @@ The new device will now appear in the main list. From here, you can:
 
 * **Manage:** Use the icons on the right side of the device card to view Info, Edit configuration, access Settings, or Delete the device.
 
+See below for a quick 30 second video demonstrating the steps described above.
+
+
+https://github.com/user-attachments/assets/ad82fa4c-684f-4102-a37b-cb2282e21d94
+
+
+
+
 
  
